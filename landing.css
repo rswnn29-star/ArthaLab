@@ -107,6 +107,7 @@ a {
   border-radius: 13px;
   background: #ffffff;
   padding: 3px;
+  overflow: hidden;
   display: grid;
   place-items: center;
   box-shadow: 0 8px 24px rgba(14, 165, 233, 0.25);
@@ -378,6 +379,7 @@ a {
   padding: 9px;
   border-radius: 26px;
   background: #ffffff;
+  overflow: hidden;
   border: 3px solid rgba(250, 204, 21, 0.72);
   box-shadow:
     0 0 0 8px rgba(34, 211, 238, 0.1),

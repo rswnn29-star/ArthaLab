@@ -92,6 +92,7 @@ button {
   border-radius: 10px;
   background: #ffffff;
   padding: 2px;
+  overflow: hidden;
   border: 2px solid rgba(250, 204, 21, 0.45);
   box-shadow: 0 0 18px rgba(34, 211, 238, 0.25);
   display: grid;
